@@ -2,13 +2,13 @@
 
 A instalação deve ter no mínimo:
 
-    WordPress >= 6.8.x;
-    PHP >= 7.4
-    Plugins instalados e ativados:
-        [Blocksy companion](https://br.wordpress.org/plugins/blocksy-companion/);
-        [Tainacan](https://br.wordpress.org/plugins/tainacan/);
-        [Suporte do tema Blocksy ao plugin Tainacan](https://br.wordpress.org/plugins/tainacan-blocksy/);
-    Tema instalado:
+* WordPress >= 6.8.x;
+* PHP >= 7.4
+* Plugins instalados e ativados:
+   * [Blocksy companion](https://br.wordpress.org/plugins/blocksy-companion/);
+   * [Tainacan](https://br.wordpress.org/plugins/tainacan/);
+   * [Suporte do tema Blocksy ao plugin Tainacan](https://br.wordpress.org/plugins/tainacan-blocksy/);
+ * Tema instalado:
         [Blocksy](https://br.wordpress.org/themes/blocksy/) (tema pai)
 
 ## Instalação
