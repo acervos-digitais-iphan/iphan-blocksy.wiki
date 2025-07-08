@@ -1,4 +1,4 @@
-## Plugins Recomendados
+## 🧰 Plugins Recomendados
 
 O tema contém uma funcionalidade de gestão de plugins recomendados. Isto é feito com ajuda da [classe `TGM_Plugin_Activation`](http://tgmpluginactivation.com/), cuja cópia está está disponível em `/vendor/class-tgm-plugin-activation.php`. A configuração das recomendações está no arquivo `/inc/plugin-dependencies.php`. futuramente novos plugins podem ser listados ali, como forma de reforçar uma consistência das instalações do Iphan, mesmo que não seja uma restritiva.
 
