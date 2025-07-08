@@ -1,6 +1,6 @@
 ## Customização do Cabeçalho. 
 
-Com exceção do botão de [menu institucional do Gov.BR](/Menu-Institucional-do-GovBR.md), o cabeçalho inteiro é montado usando o criador de cabeçalho do tema pai Blocksy (Leia mais sobre [aqui](https://creativethemes.com/blocksy/docs/header-elements/header-builder-elements/)). 
+Com exceção do botão de [menu institucional do Gov.BR](Menu-Institucional-do-GovBR), o cabeçalho inteiro é montado usando o criador de cabeçalho do tema pai Blocksy (Leia mais sobre [aqui](https://creativethemes.com/blocksy/docs/header-elements/header-builder-elements/)). 
 
 Para editar os elementos acesse "Aparência" -> "Personalizar" -> "Cabeçalho". Clicando em cada elemento surgirão opções específicas sobre ele, como por exemplo, as opções de configuração da logo.
 

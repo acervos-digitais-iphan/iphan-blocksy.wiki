@@ -1,6 +1,6 @@
 ## Customização do rodapé. 
 
-Diferentemente do cabeçalho, o conteúdo do Rodapé é gerenciado fora do menu Personalizar. Isto porque no menu Personalizar é apenas definido que o tema terá "3 linhas" de rodapé. Mas para gerir elas com todo o potencial de blocos que há no editor Gutenberg, eles foram transformados em "Padrão de Blocos".
+Diferentemente do [cabeçalho](Cabeçalho), o conteúdo do Rodapé é gerenciado fora do menu Personalizar. Isto porque no menu Personalizar é apenas definido que o tema terá "3 linhas" de rodapé. Mas para gerir elas com todo o potencial de blocos que há no editor Gutenberg, eles foram transformados em "Padrão de Blocos".
 
 Vá para "Aparência" -> "Design" -> "Padrões" e selecione uma das linhas (use o filtro "Meus Padrões" para achá-las em meio aos outros padrões do tema).
 

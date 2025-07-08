@@ -1,6 +1,6 @@
 ## Customizações das Seções de Metadado
 
-Este tema trás opções dedicadas de layout para cada metadado. Embora a maiora das configurações de uma página de item vai ser feita através do menu "Aparência" -> "Personalizar" -> "Item de -nome da coleção-", os metadados ganharam opções que podem ser configuradas individualmente. Por isso estes ajustes foram deixados para dentro do formulário de configuração dos próprios metadados. 
+Este tema trás opções dedicadas de layout para cada metadado. Embora [a maiora das configurações de uma página de item](Página-do-item-Tainacan) vai ser feita através do menu "Aparência" -> "Personalizar" -> "Item de -nome da coleção-", os metadados ganharam opções que podem ser configuradas individualmente. Por isso estes ajustes foram deixados para dentro do formulário de configuração dos próprios metadados. 
 
 Assim, acessando o plugin Tainacan -> escolha a coleção -> vá para a página de metadados da coleção -> escolha um metadado e clique no ícone de editar. 
 
