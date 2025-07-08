@@ -10,5 +10,3 @@ Uma vez selecionado você terá todas as ferramentas do editor de blocos para ed
 
 Esta funcionalidade está presenta graças ao código dos arquivos `/inc/block-patterns.php` e `/inc/footer-blocks.php`. O conteúdo padrão das linhas está definido nos arquivos da pasta `/patterns`. Para se restaurar um padrão ao seu conteúdo original proposto pelo tema, basta excluí-lo usando o menu escondido em "..." verticais.  
 
-
-
