@@ -12,6 +12,14 @@ Porém ao configurar opções nesta área, somente as coleções que estiverem c
 
 ![Captura de tela da área de configuração no formulário da coleção sobre o tema](assets/collection_item_template_option.png)
 
+Uma opção especial que foi criada para o tema em `/inc/customizer.php` foi a de se posicionar a seção de "Itens relacionados a este" abaixo da galeria de itens ao invés de abaixo dos metadados:
+
+![Captura de tela da nova opção de posicionamento da lista de itens relacionados a este](assets/customizer_items_relate_to_this_position.png)
+
+Esta opção está dentro da sub-seção onde se personaliza o layout dos "Itens relacionados a este" em cada coleção. Ela serve para cenários onde os itens relacionados devem ser apresentados como se fossem os Documento principal deste item, algo que acontece em uma coleção do BCR devido ao uso de uma coleção dedicada para Mídias.
+
+-------------------------------------
+
 Nem todos os ajustes de aparência da página do item, porém, são feitos pelo menu Personalizar. Este tema inclui opções extras que foram criadas para cada seção de metadado e para cada tipo de metadado existente. Então, para estas configurações, iremos acessar o painel de metadados da coleção. Mais adiante, listamos em detalhe quais são as opções.
 
 - [Opções extras de cada seção de metadado](Seções-de-Metadados)
