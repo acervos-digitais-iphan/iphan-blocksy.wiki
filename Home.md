@@ -1,6 +1,6 @@
 ![Logo do Iphan](https://raw.githubusercontent.com/acervos-digitais-iphan/iphan-blocksy/da1e4f00e7c7f4e258f4b58d625ab8c9deaa12ad/assets/images/logo_box.svg)
 
-## Boas-vindas à Wiki do Tema Iphan Blocksy
+## 🏠 Boas-vindas à Wiki do Tema Iphan Blocksy
 
 Este projeto visa documentar os detalhes técnicos por trás das soluções implementadas para o projeto de Tema Iphan Blocksy.
 
