@@ -14,5 +14,5 @@ Porém ao configurar opções nesta área, somente as coleções que estiverem c
 
 Nem todos os ajustes de aparência da página do item, porém, são feitos pelo menu Personalizar. Este tema inclui opções extras que foram criadas para cada seção de metadado e para cada tipo de metadado existente. Então, para estas configurações, iremos acessar o painel de metadados da coleção. Mais adiante, listamos em detalhe quais são as opções.
 
-- [Opções extras de cada seção de metadado](/Seções-de-Metadados.md)
-- [Opções extras de cada metadado](/Metadados.md)
+- [Opções extras de cada seção de metadado](Seções-de-Metadados.md)
+- [Opções extras de cada metadado](Metadados.md)
