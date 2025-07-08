@@ -1,4 +1,4 @@
-## Outras opções do menu Personalizar
+## ℹ️ Outras opções do menu Personalizar
 
 No menu "Aparência" -> "Personalizar" há uma seção "Configurações do Iphan" com algumas opções extras avulsas.
 
