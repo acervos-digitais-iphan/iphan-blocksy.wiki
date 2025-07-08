@@ -1,4 +1,4 @@
-## Customização do Cabeçalho. 
+## 🔍 Customização do Cabeçalho. 
 
 Com exceção do botão de [menu institucional do Gov.BR](Menu-Institucional-do-GovBR), o cabeçalho inteiro é montado usando o criador de cabeçalho do tema pai Blocksy (Leia mais sobre [aqui](https://creativethemes.com/blocksy/docs/header-elements/header-builder-elements/)). 
 
