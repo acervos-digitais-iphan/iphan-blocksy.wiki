@@ -1,4 +1,4 @@
-## Menu Institucional do GovBR
+## 🇧🇷 Menu Institucional do GovBR
 
 O tema possui um botão flutante especial que fica fora da navegação padrão do site. Este botão inclui links institucionais externos relevantes para o Iphan e do Governo Federal. 
 
