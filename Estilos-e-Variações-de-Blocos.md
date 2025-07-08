@@ -1,4 +1,4 @@
-## Estilos e variações de blocos
+## 🎨 Estilos e variações de blocos
 
 A maioria dos componentes visuais planejados para este tema podem ser alcançados utilizando os blocos padrão do editor de blocos Gutenberg ou utilizando algum dos [plugins recomendados](Plugins-recomendados). Porém, alguns demandam alguns ajustes de estilo que foram alcançados através de classes CSS.
 
