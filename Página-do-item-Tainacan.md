@@ -1,4 +1,4 @@
-## 📄 Customizando a página do item Tainacan
+## 📝 Customizando a página do item Tainacan
 
 O template da página de um item em Tainacan pode ser editado através do menu Personalizar. Porém, cada coleção pode ter um estilo diferente de página de itens. Para personalizar a página de uma coleção específica, vá para o menu Personalizar, procure por "Item de - nome da sua coleção -" e lá você terá opções de ajustes do posicionamento de elementos como a galeria de itens, a lista de metadados e o carrossel de itens relacionados à estes.
 
