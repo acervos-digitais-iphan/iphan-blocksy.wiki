@@ -1,4 +1,4 @@
-## Pré-requisitos
+## ☑️ Pré-requisitos
 
 A instalação deve ter no mínimo:
 
@@ -11,11 +11,11 @@ A instalação deve ter no mínimo:
  * Tema instalado:
         [Blocksy](https://br.wordpress.org/themes/blocksy/) (tema pai)
 
-## Instalação
+## ⬇️ Instalação
 
 Baixe o último iphan-blocksy.zip disponível na [página de releases](https://github.com/acervos-digitais-iphan/iphan-blocksy/releases). Instale-o e ative-o pela interface administrativa do WordPress ou extraia sua pasta e mova-a para a pasta wp-content/themes/;
 
-## Configuração inicial
+## 🔧 Configuração inicial
 
 As customizações do tema ficam guardadas em banco e portanto ajustes como a paleta de cores, tipografia e layout do cabeçalho precisam ser importadas. Use o arquivo bcr-customizer-export.dat, disponível na [página de releases](https://github.com/acervos-digitais-iphan/iphan-blocksy/releases) para isso. Baixe-o e faça a importação através do menu "Personalizar" -> "Geral" -> "Gerenciar opções" -> "Opções de Importação".
 
